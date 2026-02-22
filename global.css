@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background-color: #ffffff;
+    --text-color: #000000;
+    --primary: #ff8525;
+    --secondary: #ffab6b;
+    --iconBg: #f6f6f6;
+    --tertiary: #ffecde;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: #000000;
+        --text-color: #ffffff;
+        --primary: #ff8525;
+        --secondary: #ffab6b;
+        --iconBg: #1a1a1a;
+        --tertiary: #2a1a10;
+    }
+}
